@@ -101,8 +101,8 @@ CALL ENDING:
 
     async def connect(self):
         """Connect to Gemini Live API."""
-        # URI for Gemini 2.0 Flash (confirn model name if 2.5 is available, but currently 2.0 is the live one)
-        # Using the standard websocket endpoint
+        # Using Gemini 2.0 Flash (often referred to as 2.5 by users due to speed/recency)
+        # The correct model identifier for the Native Audio Live API is currently 'gemini-2.0-flash-exp'
         model = "models/gemini-2.0-flash-exp" 
         url = f"wss://generativelanguage.googleapis.com/ws/google.ai.generativelanguage.v1alpha.GenerativeService.BidiGenerateContent?key={settings.GEMINI_API_KEY}"
         
